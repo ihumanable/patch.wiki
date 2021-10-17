@@ -10,6 +10,8 @@ This project is a standard Mix Project, simply clone it to your local machine to
 
 Any new feature or bugfix should be accompanied with appropriate test coverage.
 
+Any new function exposed by `use Patch` should have a test case added to the [User Suite](https://github.com/ihumanable/tree/master/test/user)
+
 ## Running the tests
 
 To run the tests simply issue
@@ -22,10 +24,6 @@ mix test
 
 New features should have both `@doc` blocks and a section in the README which serves as the end-user guidebook.
 
-## Documentation Generation
-
-The README and CHANGELOG are generated from templates in `pages/templates`.  When updating the README, update the `pages/templates/README.eex` file, not the markdown files.  The changelog is based on some metadata stored in `pages/templates/releases.etf` this is just an erlang term that's been serialized with `term_to_binary`.
-
 # Cutting a new Release
 
 To cut a new release of the library, follow these steps.
@@ -33,7 +31,7 @@ To cut a new release of the library, follow these steps.
 0. Make sure the Github Actions are all passing.
 1. Create a new branch named `release/{version}`.
 2. Bump the version in `mix.exs`, this project uses SemVer 2.0
-3. Run `mix patch.release` and answer the prompts
+3. Update the changelog with a short summary and the 5 standard sections for each release.
 4. Commit the resulting files.
 5. Open a PR.
 6. Review and Merge the PR.
