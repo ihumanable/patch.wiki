@@ -10,7 +10,7 @@ This project is a standard Mix Project, simply clone it to your local machine to
 
 Any new feature or bugfix should be accompanied with appropriate test coverage.
 
-Any new function exposed by `use Patch` should have a test case added to the [User Suite](https://github.com/ihumanable/tree/master/test/user)
+Any new function exposed by `use Patch` should have a test case added to the [User Suite](https://github.com/ihumanable/patch/tree/master/test/user)
 
 ## Running the tests
 
