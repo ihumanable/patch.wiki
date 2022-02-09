@@ -31,7 +31,7 @@ To cut a new release of the library, follow these steps.
 0. Make sure the Github Actions are all passing.
 1. Create a new branch named `release/{version}`.
 2. Bump the version in `mix.exs`, this project uses SemVer 2.0
-3. Update the changelog with a short summary and the 5 standard sections for each release.
+3. Update the changelog with a short summary and the relevant standard sections for each release.  0.Minor and Major version releases require a `Breaking Changes` section, even if it only reports "None."
 4. Commit the resulting files.
 5. Open a PR.
 6. Review and Merge the PR.
